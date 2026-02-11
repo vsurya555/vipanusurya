@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Valentine Special ❤️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<audio id="bgMusic" loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Gift Box -->
+<div class="gift-section" id="giftSection">
+  <div class="gift-box" onclick="openGift()">
+    <div class="lid"></div>
+    <div class="box"></div>
+  </div>
+  <h2>Tap the Gift 🎁</h2>
+</div>
+
+<!-- 3D Book Card -->
+<div class="book-section" id="bookSection">
+
+  <div class="book" id="book">
+
+    <div class="page cover">
+      <h1>Happy Valentine's Day ❤️</h1>
+      <p>Swipe or Click to Open</p>
+    </div>
+
+    <div class="page inside">
+      <div class="message">
+        <h2>My Love 💖</h2>
+        <p>
+          You are my today and all my tomorrows 💕<br>
+          Will you marry me?
+        </p>
+
+        <div class="ring" id="ring">💍</div>
+        <button onclick="celebrate()">YES ❤️</button>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+
+<canvas id="fireworks"></canvas>
+
+<script src="script.js"></script>
+</body>
+</html>
